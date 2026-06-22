@@ -1,0 +1,6 @@
+git config --global user.name ""> registra seu nome usado globalmente
+git config --global user.email"">registra seu email usado globalmente
+git status > mostra as alterações e o estado atual do código
+git log > mostra as informações detalhadamente
+code . > abre um arquivo dentro vscode
+mkdir "nome da pasta" > serve para criar uma pasta 

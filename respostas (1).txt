@@ -1,0 +1,10 @@
+git status: minha branch
+principal e o status dos meus 
+commits 
+O que o comando git diff mostra?
+ Serve para comparar o que foi alterado no código, o que foi adicionado e retirado.
+ O que esse comando apresenta?
+git log > exibe as informações detalhadamente.
+git log --oneline > resume o bruto das informações 
+O que esse comando apresenta?
+  o git show > exibe muito mais informações detalhadamente como autor, data, linha e mensagem.
